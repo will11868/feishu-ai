@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>飞书自动化工作流搭建教程：5 个零代码场景让你的团队效率翻倍</title>
+<meta name="description" content="飞书自动化工作流完整教程：审批自动流转、定时提醒、数据自动汇总、跨表关联、AI 自动处理。零代码，照着配就能用。">
+<meta name="keywords" content="飞书自动化,飞书工作流,飞书审批自动化,飞书多维表格自动化,零代码自动化">
+<style>:root{--c1:#fff;--c2:#f7f7f7;--c3:#333;--c4:#666;--accent:#3370ff}*{margin:0;padding:0;box-sizing:border-box}body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:var(--c3);line-height:1.8}main{max-width:720px;margin:0 auto;padding:40px 20px}h1{font-size:1.8em;margin-bottom:12px;line-height:1.3}h2{font-size:1.35em;margin:32px 0 12px;border-bottom:2px solid var(--c2);padding-bottom:6px}h3{font-size:1.15em;margin:20px 0 8px}.meta{color:var(--c4);font-size:.9em;margin-bottom:24px}p{margin-bottom:16px}pre{background:var(--c2);padding:16px;border-radius:8px;overflow-x:auto;font-size:.9em;margin:16px 0}code{font-family:"SF Mono",Monaco,monospace;font-size:.9em}ol,ul{margin:12px 0 20px 24px}li{margin-bottom:8px}.cta-box{background:var(--c2);padding:24px;text-align:center;border-radius:10px;margin:32px 0}nav{margin-bottom:24px}nav a{color:var(--accent);text-decoration:none}.tip{background:#e8f4fd;border-left:4px solid var(--accent);padding:12px 16px;margin:16px 0;border-radius:4px}</style>
+</head>
+<body>
+<main>
+<nav><a href="../index.html">← 飞书 AI 模板首页</a></nav>
+
+<h1>飞书自动化工作流搭建教程：5 个零代码场景</h1>
+<div class="meta">2026 年 5 月 · 约 2000 字</div>
+
+<h2>为什么飞书自动化是企业效率的核心</h2>
+<p>飞书不仅仅是 IM 和文档。它的多维表格 + 自动化 + aily AI 组合，可以替代 80% 的手工重复操作。关键是：<strong>不需要写代码</strong>。</p>
+<p>这篇文章教你 5 个最常见、最容易落地的自动化工作流场景。</p>
+
+<h2>场景 1：审批自动流转</h2>
+<p>传统：员工填纸质单 → 找领导签字 → 送财务 → 等回复。一个报销单可能拖一周。</p>
+<p>飞书方案：</p>
+<ol>
+  <li>创建「费用报销」多维表格</li>
+  <li>设置自动化规则：新增记录 → 通知审批人</li>
+  <li>审批人点击「同意」→ 自动通知财务打款</li>
+  <li>超 48h 未处理 → 自动催办</li>
+</ol>
+<p>整个流程从几天缩短到几小时。</p>
+
+<div class="tip"><strong>省时估算</strong>：10 人团队，每月 30 个审批单 × 15 分钟 = 450 分钟/月。自动化后降到 5 分钟/单 = 150 分钟/月。每月省 5 小时。</div>
+
+<h2>场景 2：定时提醒自动化</h2>
+<p>场景：合同到期续约、客户 7 天未跟进、项目里程碑到期。</p>
+<p>飞书配置：</p>
+<pre><code>自动化条件：字段「到期日期」= 今天 + 7 天
+执行操作：发送飞书消息提醒负责人
+频率：每天早上 9 点检查一次</code></pre>
+<p>这个配置 3 分钟搞定，之后完全自动运行。</p>
+
+<h2>场景 3：数据自动汇总</h2>
+<p>场景：每周五自动生成「本周团队工作汇总」。</p>
+<p>传统做法：周五下午各小组写 Word → 合并 → 排版。每人 30 分钟，10 人团队 = 5 小时。</p>
+<p>飞书方案：</p>
+<ol>
+  <li>每个成员在「日报」多维表格中填写当天工作</li>
+  <li>周五 16:00 自动化触发 → 汇总本周所有记录</li>
+  <li>生成汇总报告，自动发到群聊</li>
+</ol>
+<p>结合 aily AI，还能自动分类、提炼关键成果。</p>
+
+<h2>场景 4：跨表数据关联</h2>
+<p>场景：客户表 + 合同表 + 收款表，三表联动。</p>
+<p>飞书多维表格支持「关联字段」——A 表关联 B 表，自动带出关联数据。比如：</p>
+<ul>
+  <li>合同表关联客户表 → 自动显示客户名称、联系人</li>
+  <li>收款表关联合同表 → 自动显示合同金额、已收金额</li>
+  <li>合同到期自动提醒 → 通知商务续约</li>
+</ul>
+<p>不需要 ERP 系统，飞书多维表格就能搭建小型 CRM+合同+财务系统。</p>
+
+<h2>场景 5：AI 自动处理（aily）</h2>
+<p>飞书 aily 是飞书的 AI 引擎，可以对表格数据做智能处理：</p>
+<ul>
+  <li>客户聊天截图 → AI 自动提取关键信息 → 填入 CRM 表</li>
+  <li>发票照片 → AI 识别金额/日期/抬头 → 填入报销表</li>
+  <li>会议录音 → AI 生成纪要 → 自动分发到参会人</li>
+  <li>周报草稿 → AI 润色 + 补充 → 一键发送</li>
+</ul>
+<p>每一个场景都有对应的模板，开箱即用。</p>
+
+<h2>怎么开始</h2>
+<p>第一步：打开飞书 → 多维表格 → 新建表格 → 选择模板或空白表格。</p>
+<p>第二步：进入「自动化」菜单 → 新建自动化 → 选择触发条件和执行操作。</p>
+<p>第三步：如果需要 AI 处理，开启 aily → 配置提示词 → 关联到自动化流程。</p>
+
+<div class="cta-box">
+  <p><strong>不想自己配？</strong></p>
+  <p>我们做了 13 个飞书 AI 模板，覆盖周报、CRM、报销、项目管理、OKR、招聘等场景。</p>
+  <p>每个模板 5 分钟部署，照着指南操作即可。</p>
+  <p>单个 ¥29-39 | 三件套 ¥69 | 全集 ¥199</p>
+  <p><a href="../index.html#contact">加微信获取模板 →</a></p>
+</div>
+
+<p style="margin-top:40px;color:var(--c4);font-size:.9em">发布于 2026-05-23 · <a href="../index.html">飞书 AI 模板首页</a></p>
+</main>
+</body>
+</html>

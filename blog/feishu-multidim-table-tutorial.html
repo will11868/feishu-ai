@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>飞书多维表格教程：从入门到精通（2026 完整指南）</title>
+<meta name="description" content="飞书多维表格完整教程：基础操作、字段类型、视图切换、自动化配置、关联表、公式计算、权限管理。零基础也能上手。">
+<meta name="keywords" content="飞书多维表格教程,飞书多维表格怎么用,飞书表格,多维表格入门,飞书教程">
+<style>:root{--c1:#fff;--c2:#f7f7f7;--c3:#333;--c4:#666;--accent:#3370ff}*{margin:0;padding:0;box-sizing:border-box}body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:var(--c3);line-height:1.8}main{max-width:720px;margin:0 auto;padding:40px 20px}h1{font-size:1.8em;margin-bottom:12px;line-height:1.3}h2{font-size:1.35em;margin:32px 0 12px;border-bottom:2px solid var(--c2);padding-bottom:6px}h3{font-size:1.15em;margin:20px 0 8px}.meta{color:var(--c4);font-size:.9em;margin-bottom:24px}p{margin-bottom:16px}table{width:100%;border-collapse:collapse;margin:20px 0;font-size:.92em}th{background:var(--c2);padding:10px 12px;text-align:left;font-weight:600}td{padding:10px 12px;border-bottom:1px solid #eee}ol,ul{margin:12px 0 20px 24px}li{margin-bottom:8px}.cta-box{background:var(--c2);padding:24px;text-align:center;border-radius:10px;margin:32px 0}nav{margin-bottom:24px}nav a{color:var(--accent);text-decoration:none}.tip{background:#e8f4fd;border-left:4px solid var(--accent);padding:12px 16px;margin:16px 0;border-radius:4px}</style>
+</head>
+<body>
+<main>
+<nav><a href="../index.html">← 飞书 AI 模板首页</a></nav>
+
+<h1>飞书多维表格教程：从入门到精通</h1>
+<div class="meta">2026 年 5 月 · 约 2200 字</div>
+
+<h2>多维表格是什么</h2>
+<p>飞书多维表格 = Excel 的灵活性 + 数据库的结构化 + 飞书生态的连通性。它可以：</p>
+<ul>
+  <li>像 Excel 一样编辑单元格、拖拽排序</li>
+  <li>像数据库一样定义字段类型（文本/数字/日期/单选/人员/文件/关联等 20+ 种）</li>
+  <li>像 Notion 一样多视图切换（表格/看板/甘特/日历/表单）</li>
+  <li>像 Zapier 一样配置自动化规则</li>
+</ul>
+
+<h2>基础操作（5 分钟上手）</h2>
+
+<h3>创建表格</h3>
+<p>打开飞书 → 左侧菜单「多维表格」→ 新建 → 选择空白表格或模板。建议从模板开始，改起来更快。</p>
+
+<h3>字段类型</h3>
+<p>这是多维表格最核心的概念。每个列有一个「类型」：</p>
+<table>
+<tr><th>字段类型</th><th>用途</th><th>示例</th></tr>
+<tr><td>文本</td><td>通用文字</td><td>客户名称、备注</td></tr>
+<tr><td>数字</td><td>金额、数量</td><td>¥29、13 件</td></tr>
+<tr><td>日期</td><td>时间节点</td><td>到期日、创建时间</td></tr>
+<tr><td>单选/多选</td><td>分类标签</td><td>状态：待跟进/已成交</td></tr>
+<tr><td>人员</td><td>飞书通讯录</td><td>负责人</td></tr>
+<tr><td>文件</td><td>图片/附件</td><td>发票照片、合同 PDF</td></tr>
+<tr><td>关联</td><td>跨表引用</td><td>关联客户表</td></tr>
+<tr><td>公式</td><td>自动计算</td><td>剩余金额 = 总额 - 已收</td></tr>
+<tr><td>按钮</td><td>触发操作</td><td>一键发送提醒</td></tr>
+</table>
+
+<div class="tip"><strong>关键技巧</strong>：字段类型选对了，后面的自动化、视图、AI 处理才能正常运行。新建表格时先花 2 分钟想清楚每列的类型。</div>
+
+<h2>视图切换</h2>
+<p>同一份数据，不同视角：</p>
+<ul>
+  <li><strong>表格视图</strong>：传统的行列视图，适合数据录入和浏览</li>
+  <li><strong>看板视图</strong>：按状态分组（如：待处理 / 进行中 / 已完成），适合项目管理</li>
+  <li><strong>甘特视图</strong>：时间线展示，适合项目排期</li>
+  <li><strong>日历视图</strong>：按日期排列，适合日程管理</li>
+  <li><strong>表单视图</strong>：生成填写表单，分享给外部人员填写</li>
+</ul>
+<p>切换方式：表格右上角「+」→ 选择视图类型。</p>
+
+<h2>自动化配置</h2>
+<p>进入「自动化」标签 → 新建 → 设置触发条件 + 执行操作：</p>
+<ul>
+  <li><strong>触发条件</strong>：新增记录、修改字段、到达指定时间</li>
+  <li><strong>执行操作</strong>：发送飞书消息、修改字段、调用 Webhook、触发 aily AI</li>
+</ul>
+<p>常用例子：客户状态变为「已成交」→ 自动通知财务开发票。</p>
+
+<h2>权限管理</h2>
+<p>多维表格支持精细权限：</p>
+<ul>
+  <li>表级别：谁能查看 / 编辑这张表</li>
+  <li>字段级别：某些敏感列只有管理员可见（如成本、利润）</li>
+  <li>记录级别：销售人员只能看自己的客户</li>
+</ul>
+
+<h2>进阶：关联表 + 公式</h2>
+<p>当你有 2 张以上的表，关联字段让它们联动：</p>
+<ol>
+  <li>创建「客户表」和「合同表」</li>
+  <li>合同表中加一个「关联字段」指向客户表</li>
+  <li>选择合同时自动显示客户名称、联系人、电话</li>
+  <li>公式字段计算：合同总金额 - SUM(关联的收款记录.金额) = 未收金额</li>
+</ol>
+<p>这就是轻量级 CRM+合同管理系统的核心逻辑。</p>
+
+<h2>结合 aily AI</h2>
+<p>aily 是飞书内置的 AI 引擎，可以直接处理多维表格数据。比如：</p>
+<ul>
+  <li>把聊天记录截图丢进表格 → aily 自动提取客户信息</li>
+  <li>每天 18:00 自动用 aily 生成当日工作摘要</li>
+  <li>发票照片上传 → aily 识别金额、抬头、日期，自动填表</li>
+</ul>
+
+<div class="cta-box">
+  <p><strong>不想从零搭建？</strong></p>
+  <p>我们做好了 13 个飞书 AI 模板，覆盖客户管理、周报、报销、项目管理等高频场景。</p>
+  <p>每个模板含：多维表格 + aily 提示词 + 部署指南 + 自动化规则（已配置）</p>
+  <p>单个 ¥29-39 | 三件套 ¥69 | 全集 ¥199</p>
+  <p><a href="../index.html#contact">加微信发「目录」→</a></p>
+</div>
+
+<p style="margin-top:40px;color:var(--c4);font-size:.9em">发布于 2026-05-23 · <a href="../index.html">飞书 AI 模板首页</a></p>
+</main>
+</body>
+</html>

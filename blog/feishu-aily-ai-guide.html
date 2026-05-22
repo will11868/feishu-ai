@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>飞书 aily 怎么用？AI 自动化完整指南（2026）</title>
+<meta name="description" content="飞书 aily 完整使用指南：如何开启、配置提示词、连接多维表格、自动处理数据。8 个真实案例教你用 AI 省掉重复劳动。">
+<meta name="keywords" content="飞书aily,飞书aily怎么用,飞书AI,飞书人工智能,飞书自动化AI,飞书AI提示词">
+<style>:root{--c1:#fff;--c2:#f7f7f7;--c3:#333;--c4:#666;--accent:#3370ff}*{margin:0;padding:0;box-sizing:border-box}body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:var(--c3);line-height:1.8}main{max-width:720px;margin:0 auto;padding:40px 20px}h1{font-size:1.8em;margin-bottom:12px;line-height:1.3}h2{font-size:1.35em;margin:32px 0 12px;border-bottom:2px solid var(--c2);padding-bottom:6px}h3{font-size:1.15em;margin:20px 0 8px}.meta{color:var(--c4);font-size:.9em;margin-bottom:24px}p{margin-bottom:16px}pre{background:var(--c2);padding:16px;border-radius:8px;overflow-x:auto;font-size:.9em;margin:16px 0}code{font-family:"SF Mono",Monaco,monospace;font-size:.9em}ol,ul{margin:12px 0 20px 24px}li{margin-bottom:8px}.cta-box{background:var(--c2);padding:24px;text-align:center;border-radius:10px;margin:32px 0}nav{margin-bottom:24px}nav a{color:var(--accent);text-decoration:none}.case{background:#f0faf0;border-left:4px solid #52c41a;padding:12px 16px;margin:16px 0;border-radius:4px}</style>
+</head>
+<body>
+<main>
+<nav><a href="../index.html">← 飞书 AI 模板首页</a></nav>
+
+<h1>飞书 aily 怎么用？AI 自动化完整指南</h1>
+<div class="meta">2026 年 5 月 · 约 2000 字</div>
+
+<h2>aily 是什么</h2>
+<p>aily 是飞书内置的 AI 引擎（原「飞书智能伙伴」），可以理解成：<strong>飞书版的 ChatGPT + 自动化执行能力</strong>。它和 ChatGPT 最大的区别是：</p>
+<ul>
+  <li>ChatGPT 只能对话 → aily 可以直接操作你的多维表格数据</li>
+  <li>ChatGPT 是独立 App → aily 嵌入飞书工作流，和消息、文档、表格打通</li>
+  <li>ChatGPT 按条对话 → aily 可以定时自动运行（如每天 18:00 生成日报）</li>
+</ul>
+
+<h2>如何开启 aily</h2>
+<ol>
+  <li>打开飞书 → 左侧「更多」→ 搜索「aily」</li>
+  <li>首次使用需要管理员开通（飞书企业版已包含）</li>
+  <li>进入 aily 后 → 新建「智能体」</li>
+</ol>
+
+<h2>配置你的第一个 aily 智能体</h2>
+<p>aily 的核心是<strong>提示词</strong>（Prompt）。一个简单的周报生成提示词：</p>
+<pre><code>你是一个周报助手。请根据以下工作记录，生成一份简洁的周报。
+
+要求：
+1. 按「本周完成」「下周计划」「需要协调」三段式
+2. 每条不超过 50 字
+3. 突出关键成果和数据
+4. 语气专业、简洁
+
+工作记录：
+{{多维表格中的本周记录}}</code></pre>
+
+<p>配置好后，每次有新记录添加到表格，aily 就自动处理。</p>
+
+<h2>aily 的 3 种触发方式</h2>
+<ol>
+  <li><strong>手动触发</strong>：在 aily 对话窗口输入指令</li>
+  <li><strong>自动化触发</strong>：多维表格自动化规则 → 新增/修改记录 → 调用 aily</li>
+  <li><strong>定时触发</strong>：每天/每周固定时间自动执行（如每周五 17:00 生成周报）</li>
+</ol>
+<p>第三种方式最强大 —— 配置一次，永久自动运行。</p>
+
+<h2>8 个真实 aily 使用案例</h2>
+
+<div class="case"><strong>案例 1：自动生成周报</strong><br>
+每周五 17:00 自动抓取团队成员在「日报表」中的本周记录 → aily 汇总生成周报 → 发到群聊。30 秒完成，替代每人 30 分钟手工写。</div>
+
+<div class="case"><strong>案例 2：发票 OCR 自动填表</strong><br>
+拍照发票上传到飞书群 → 自动化存入多维表格 → aily 识别金额/抬头/日期/税号 → 填入费用报销表 → 通知财务审批。</div>
+
+<div class="case"><strong>案例 3：客户信息自动提取</strong><br>
+销售把聊天截图发到飞书群 → aily 提取客户名称/行业/需求/预算/联系方式 → 自动建立 CRM 记录 → 设置 3 天跟进提醒。</div>
+
+<div class="case"><strong>案例 4：合同关键信息提取</strong><br>
+上传合同 PDF → aily 提取甲方/乙方/金额/起止日期/付款条款 → 填入合同管理表 → 到期前 30 天自动提醒续约。</div>
+
+<div class="case"><strong>案例 5：会议纪要自动生成</strong><br>
+会议录音上传 → aily 转文字 + 提取待办项/决定/负责人/截止日期 → 生成纪要 → 自动 @相关人员。</div>
+
+<div class="case"><strong>案例 6：项目管理智能助手</strong><br>
+当任务状态超过 3 天未更新 → aily 自动询问负责人进度 → 如有风险自动通知项目经理。</div>
+
+<div class="case"><strong>案例 7：候选人筛选</strong><br>
+上传简历 PDF → aily 提取经验/技能/期望薪资 → 匹配 JD 要求 → 打分排序 → 自动发面试邀请。</div>
+
+<div class="case"><strong>案例 8：OKR 进度追踪</strong><br>
+每月 1 号 aily 回顾上月 OKR 完成情况 → 分析未达成原因 → 给出本月调整建议。</div>
+
+<h2>写 aily 提示词的技巧</h2>
+<ul>
+  <li><strong>角色设定</strong>：「你是一个 XX 专家/助手」</li>
+  <li><strong>明确输出格式</strong>：「按以下格式输出：1. ... 2. ...」</li>
+  <li><strong>限制长度</strong>：「每条不超过 50 字」</li>
+  <li><strong>用 {{变量}} 引用表格数据</strong></li>
+  <li><strong>给出几个示例</strong>（few-shot）：告诉 AI 什么是好的输出</li>
+</ul>
+
+<h2>aily vs 其他 AI 工具</h2>
+<table>
+<tr><th>功能</th><th>aily</th><th>ChatGPT</th><th>Zapier AI</th></tr>
+<tr><td>集成飞书表格</td><td>✅ 原生</td><td>❌ 需开发</td><td>❌ 需开发</td></tr>
+<tr><td>定时自动运行</td><td>✅ 内置</td><td>❌</td><td>✅ 付费</td></tr>
+<tr><td>中文优化</td><td>✅ 优秀</td><td>✅ 优秀</td><td>⚠️ 一般</td></tr>
+<tr><td>价格</td><td>企业版已含</td><td>$20/月</td><td>$30/月起</td></tr>
+</table>
+
+<div class="cta-box">
+  <p><strong>不想自己写提示词？</strong></p>
+  <p>我们给 13 个场景都写好了 aily 提示词，配合多维表格模板，开箱即用。</p>
+  <p>每个模板 = 多维表格结构 + aily 提示词（2-4 套） + 自动化规则 + 部署指南</p>
+  <p>单个 ¥29-39 | 三件套 ¥69 | 全集 ¥199</p>
+  <p><a href="../index.html#contact">加微信查看全部 13 个模板 →</a></p>
+</div>
+
+<p style="margin-top:40px;color:var(--c4);font-size:.9em">发布于 2026-05-23 · <a href="../index.html">飞书 AI 模板首页</a></p>
+</main>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>飞书 AI 周报全攻略：从 0 到自动生成，小白也能上手 (2026)</title>
+<meta name="description" content="飞书自带的 AI 助手 aily 可以自动写周报。本文从激活 aily 到自动生成周报，每一步都截图讲清楚。不用写代码，5 分钟搞定。">
+<meta name="keywords" content="飞书周报,飞书AI周报,aily周报,飞书自动周报,飞书智能周报模板">
+<style>
+  :root { --c1:#fff; --c2:#f7f7f7; --c3:#333; --c4:#666; --accent:#3370ff; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color:var(--c3); line-height:1.8; }
+  main { max-width: 720px; margin:0 auto; padding:40px 20px; }
+  h1 { font-size:1.8em; margin-bottom:12px; line-height:1.3; }
+  h2 { font-size:1.35em; margin:32px 0 12px; border-bottom:2px solid var(--c2); padding-bottom:6px; }
+  h3 { font-size:1.15em; margin:20px 0 8px; }
+  .meta { color:var(--c4); font-size:0.9em; margin-bottom:24px; }
+  p { margin-bottom:16px; }
+  ol, ul { margin:12px 0 20px 24px; }
+  li { margin-bottom:8px; }
+  code { background:var(--c2); padding:2px 6px; border-radius:3px; font-size:0.9em; }
+  pre { background:var(--c2); padding:16px; border-radius:8px; overflow-x:auto; margin-bottom:20px; }
+  .tip { background:#e6f7e6; border-left:4px solid #07c160; padding:12px 16px; margin:20px 0; border-radius:4px; }
+  .warn { background:#fff3cd; border-left:4px solid #ffc107; padding:12px 16px; margin:20px 0; border-radius:4px; }
+  .cta-box { background:var(--c2); padding:24px; text-align:center; border-radius:10px; margin:32px 0; }
+  .cta-box a { color:var(--accent); font-weight:600; }
+  nav { margin-bottom:24px; }
+  nav a { color:var(--accent); text-decoration:none; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="../index.html">← 飞书 AI 模板首页</a></nav>
+
+<h1>飞书 AI 周报全攻略：从 0 到自动生成，小白也能上手</h1>
+<div class="meta">2026 年 5 月 · 约 1800 字</div>
+
+<h2>为什么你需要这个</h2>
+<p>每个周五下午，你是不是都在翻聊天记录、回忆这周干了啥？写一篇周报平均耗时 30 分钟，一年下来就是 26 个小时——差不多一整天的清醒时间。而飞书自带的 AI 助手 aily，能在 5 分钟之内完成这一切。</p>
+<p>这篇文章会一步一步教你：激活 aily → 设置提示词 → 自动生成周报 → 定时发送到群。不需要任何技术背景。</p>
+
+<h2>Step 1：激活 aily（免费）</h2>
+<ol>
+  <li>打开飞书桌面端或网页版</li>
+  <li>顶部搜索框输入 <code>aily</code></li>
+  <li>点击搜索结果中的「智能伙伴 aily」</li>
+  <li>如果还没激活，点击「申请激活」— 通常秒批</li>
+  <li>激活后 aily 会出现在你的联系人列表中</li>
+</ol>
+<div class="tip"><strong>提示：</strong>aily 是飞书自带的 AI 助手，免费使用，不需要额外付费。它就在你的飞书里，只是很多人不知道。</div>
+
+<h2>Step 2：教 aily 写周报的格式</h2>
+<p>你需要给 aily 一个「提示词」——告诉它周报长什么样。以下是经过验证的模板，复制粘贴直接可用：</p>
+<pre>你是我的周报助手。每周五下午 5 点，请帮我生成本周工作总结。
+
+## 信息来源
+1. 我本周在飞书中编辑过的文档
+2. 我本周参加的会议（从飞书日历获取）
+3. 我在群聊中被 @ 的消息
+
+## 输出格式
+### 本周完成
+- [项目名] 完成了什么 → 带来了什么结果（用数据说话）
+
+### 下周计划
+- [项目名] 要做什么 → 预计完成时间
+
+### 风险与卡点
+- 什么问题 → 影响是什么 → 建议方案
+
+### 需要协助
+- 需要谁 → 协助什么 → 截止时间
+
+## 风格要求
+- 结果导向，每条用数据衡量
+- 语言简洁，一条不超过 2 行</pre>
+<p>把这个发给 aily，然后说「记住这个格式，以后每周五按这个来」。aily 会记住你的偏好。</p>
+
+<h2>Step 3：创建周报存档表格</h2>
+<p>直接对 aily 说：</p>
+<pre>帮我建一个周报管理表格，包含以下字段：
+姓名（文本）、日期（日期）、本周完成（文本）、下周计划（文本）、风险卡点（文本）、需要协助（文本）、项目（单选：产品研发/市场营销/客户交付/内部管理/其他）、质量评分（数字 1-5）、AI评语（文本）、状态（单选：草稿/已提交/已审核）</pre>
+<p>aily 会一键生成多维表格，以后所有周报都会存档在这里。</p>
+
+<h2>Step 4：设置定时自动生成</h2>
+<ol>
+  <li>在 aily 对话框中打开「任务」模式</li>
+  <li>添加定时任务：<strong>每周五 17:00</strong></li>
+  <li>任务内容：「生成我的本周周报，写入多维表格【周报存档】」</li>
+  <li>保存</li>
+</ol>
+<p>从此每周五下午 5 点，aily 会自动：</p>
+<ol>
+  <li>扫描你本周的飞书活动（文档、会议、消息）</li>
+  <li>按你设定的格式生成周报</li>
+  <li>写入多维表格存档</li>
+</ol>
+<p>你只需要检查一下、点发送。整个过程不到 30 秒。</p>
+
+<h2>如果你不想自己配置</h2>
+<p>我们有现成的 AI 智能周报模板，包含 3 套不同风格的提示词（标准职场/管理岗/极简风）+ 多维表格模板 + 5 分钟部署指南。一键复制就能用。</p>
+<div class="cta-box">
+  <p><strong>AI 智能周报生成器模板 · ¥29</strong></p>
+  <p>加微信发送「周报」即可免费预览</p>
+  <p><a href="../index.html#contact">点此查看联系方式 →</a></p>
+</div>
+
+<h2>常见问题</h2>
+<h3>Q: aily 找不到我的飞书文档怎么办？</h3>
+<p>确认文档权限是你能访问的。aily 只能读取你可见的内容。</p>
+<h3>Q: 生成的内容太笼统？</h3>
+<p>给 aily 更多上下文，比如「重点关注 X 项目」「用数据说话」「控制在 500 字以内」。</p>
+<h3>Q: 我需要汇总下属的周报？</h3>
+<p>让下属也把周报写入同一个多维表格。然后告诉 aily：「从周报存档表格中读取所有本周期记录，汇总成我的管理周报」。</p>
+
+<p style="margin-top:40px;color:var(--c4);font-size:0.9em;">发布于 2026-05-23 · <a href="../index.html">飞书 AI 模板首页</a></p>
+</main>
+</body>
+</html>
